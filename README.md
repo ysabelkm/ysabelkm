@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="terminal-header.svg" alt="Terminal window: $ whoami, Ysabel Ezeani, Software Developer, Lagos, Nigeria" width="820" />
+  <img src="terminal-header.svg" alt="Terminal window: $ whoami, Ysabel Ezeani, Software Engineer, Lagos, Nigeria" width="820" />
 </p>
 
 I build web and mobile apps, from offline Bluetooth chat to e-commerce platforms.

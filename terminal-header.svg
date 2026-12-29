@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 236" role="img" aria-label="Ysabel Ezeani, Software Developer, Lagos, Nigeria">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 236" role="img" aria-label="Ysabel Ezeani, Software Engineer, Lagos, Nigeria">
   <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .line { animation: show .5s ease-out both; }
@@ -19,7 +19,7 @@
   <text x="410" y="24" text-anchor="middle" font-size="16" fill="#8b949e">~/portfolio</text>
   <text x="25" y="74" font-size="17" fill="#f0f6fc">$ whoami</text>
   <text class="line name" x="25" y="115" font-size="30" font-weight="700" fill="#f0f6fc">Ysabel Ezeani</text>
-  <text class="line role" x="25" y="147" font-size="17" fill="#c9d1d9">Software Developer</text>
+  <text class="line role" x="25" y="147" font-size="17" fill="#c9d1d9">Software Engineer</text>
   <text class="line place" x="25" y="173" font-size="17" fill="#8b949e">Lagos, Nigeria</text>
   <g class="line prompt">
     <text x="25" y="208" font-size="17" fill="#f0f6fc">$</text>
