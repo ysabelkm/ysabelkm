@@ -64,6 +64,15 @@ I build web and mobile software, from simple client-side communication apps to f
 - **[AI-Vative](https://aivative.com)**: AI detection and writing platform
 - **[Scribble Green](https://scribblegreen.com)**: software solutions for businesses
 
+## Stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ysabelkm&background=0d1117&border=30363d&stroke=30363d&ring=f0f6fc&fire=f0f6fc&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=f0f6fc&sideLabels=f0f6fc&dates=8b949e&border_radius=8" />
+    <img src="https://streak-stats.demolab.com?user=ysabelkm&background=ffffff&border=d1d9e0&stroke=d1d9e0&ring=1f2328&fire=1f2328&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1f2328&sideLabels=1f2328&dates=59636e&border_radius=8" alt="GitHub contribution streak" height="165" />
+  </picture>
+</p>
+
 ## Find Me
 
 <p align="center">
