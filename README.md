@@ -30,7 +30,6 @@ I build web and mobile software, from simple client-side communication apps to f
     <td><strong>Backend:</strong></td>
     <td>
       <img src="https://img.shields.io/badge/-Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/-Go-000000?style=flat-square&logo=Go&logoColor=white" alt="Go" />
       <img src="https://img.shields.io/badge/-MySQL-000000?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/-GraphQL-000000?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
       <img src="https://img.shields.io/badge/-REST%20APIs-000000?style=flat-square" alt="REST APIs" />
