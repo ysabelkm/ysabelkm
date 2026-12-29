@@ -11,6 +11,10 @@ I build web and mobile software, from simple client-side communication apps to f
   <img src="stack/frontend.svg" alt="Frontend: React, Next.js, Tailwind CSS, Framer Motion" width="408" />
   <img src="stack/backend.svg" alt="Backend: Node.js, MySQL, GraphQL, REST APIs, WebSockets" width="408" />
   <img src="stack/mobile.svg" alt="Mobile: Flutter, React Native" width="408" />
+  <picture>
+    <source media="(max-width: 767px)" srcset="stack/cloud.svg" />
+    <img src="stack/cloud-wide.svg" alt="Cloud: Google Cloud, AWS, Hetzner, Microsoft Azure" width="820" />
+  </picture>
 </p>
 
 ## Projects
