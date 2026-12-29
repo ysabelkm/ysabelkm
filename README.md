@@ -12,7 +12,7 @@ I build web and mobile apps, from offline Bluetooth chat to e-commerce platforms
     <td>
       <img src="https://img.shields.io/badge/-TypeScript-000000?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/-JavaScript-000000?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/-Go-000000?style=flat-square&logo=Go&logoColor=white" alt="Go" />
       <img src="https://img.shields.io/badge/-Swift-000000?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
       <img src="https://img.shields.io/badge/-Kotlin-000000?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
     </td>
@@ -30,7 +30,7 @@ I build web and mobile apps, from offline Bluetooth chat to e-commerce platforms
     <td><strong>Backend:</strong></td>
     <td>
       <img src="https://img.shields.io/badge/-Node.js-000000?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/-Django-000000?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/-Go-000000?style=flat-square&logo=Go&logoColor=white" alt="Go" />
       <img src="https://img.shields.io/badge/-MySQL-000000?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/-GraphQL-000000?style=flat-square&logo=graphql&logoColor=white" alt="GraphQL" />
       <img src="https://img.shields.io/badge/-REST%20APIs-000000?style=flat-square" alt="REST APIs" />
