@@ -57,13 +57,6 @@ I build web and mobile software, from simple client-side communication apps to f
   </tr>
 </table>
 
-## Projects
-
-- **Hopper**: offline chat app that works over Bluetooth mesh, built with Flutter
-- **[Marpe](https://marpe.online)**: global sourcing and procurement platform
-- **[AI-Vative](https://aivative.com)**: AI detection and writing platform
-- **[Scribble Green](https://scribblegreen.com)**: software solutions for businesses
-
 ## Stats
 
 <p align="center">
