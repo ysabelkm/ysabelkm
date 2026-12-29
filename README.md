@@ -2,7 +2,7 @@
   <img src="terminal-header.svg" alt="Terminal window: $ whoami, Ysabel Ezeani, Software Engineer, Lagos, Nigeria" width="820" />
 </p>
 
-I build web and mobile apps, from offline Bluetooth chat to e-commerce platforms.
+I build web and mobile software, from simple client-side communication apps to fintech platforms.
 
 ## Tech Stack
 
