@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="terminal-header.svg" alt="Terminal window: $ whoami, Ysabel Ezeani, Software Engineer, Lagos, Nigeria" width="820" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="terminal-header.svg" />
+    <img src="terminal-header-light.svg" alt="Terminal window: $ whoami, Ysabel Ezeani, Software Engineer, Lagos, Nigeria" width="820" />
+  </picture>
 </p>
 
 I build web and mobile software, from simple client-side communication apps to fintech platforms.
@@ -7,13 +10,11 @@ I build web and mobile software, from simple client-side communication apps to f
 ## Tech Stack
 
 <p align="center">
-  <img src="stack/languages.svg" alt="Languages: TypeScript, JavaScript, Go, Swift, Kotlin" width="408" />
-  <img src="stack/frontend.svg" alt="Frontend: React, Next.js, Tailwind CSS, Framer Motion" width="408" />
-  <img src="stack/backend.svg" alt="Backend: Node.js, MySQL, GraphQL, REST APIs, WebSockets" width="408" />
-  <img src="stack/mobile.svg" alt="Mobile: Flutter, React Native" width="408" />
   <picture>
-    <source media="(max-width: 767px)" srcset="stack/cloud.svg" />
-    <img src="stack/cloud-wide.svg" alt="Cloud: Google Cloud, AWS, Hetzner, Microsoft Azure" width="820" />
+    <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="stack/table-mobile.svg" />
+    <source media="(max-width: 767px)" srcset="stack/table-mobile-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="stack/table.svg" />
+    <img src="stack/table-light.svg" alt="Languages: TypeScript, JavaScript, Go, Swift, Kotlin; Frontend: React, Next.js, Tailwind CSS, Framer Motion; Backend: Node.js, MySQL, GraphQL, REST APIs, WebSockets; Mobile: Flutter, React Native; Cloud: Google Cloud, AWS, Hetzner, Microsoft Azure" width="820" />
   </picture>
 </p>
 
