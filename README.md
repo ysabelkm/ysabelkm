@@ -11,9 +11,9 @@
 
 <picture><source media="(max-width: 600px)" srcset="design/alien-phone.webp"><img src="design/alien.webp" align="right" width="28%" alt="Silhouette of an alien filled with stars, pointing to the left."></picture>
 
-I build web and mobile software, from simple client-side communication apps to fintech platforms.
+I build scalable, enterprise systems, primarily in TypeScript and Node.js, from simple client-side communication apps to fintech platforms.
 
-On the web I work with TypeScript, React and Next.js, with Go and Node.js behind them. On mobile I use Flutter, React Native, Swift and Kotlin.
+I've also had experience building really cool apps in Flutter and React Native, and you can check them out on [my website](https://ye-portfolio-ten.vercel.app). Kotlin has challenged me the most 💀 but it's all love, I've done great stuff in Kotlin and Swift.
 
 <em>Currently working on</em> [Hopper](https://hopperafrica.com) and [Ambient](https://ambientlab.live).
 
