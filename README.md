@@ -9,7 +9,7 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/headings/abstract-dark.svg"><img src="design/headings/abstract-light.svg" height="38" alt="Abstract"></picture></h2>
 
-<img src="design/satellite.jpg" align="right" width="36%" alt="A communications satellite above the ocean, just released from the Space Shuttle.">
+<img src="design/alien.jpg" align="right" width="28%" alt="Silhouette of an alien filled with stars, pointing to the left.">
 
 I build web and mobile software, from simple client-side communication apps to fintech platforms.
 
@@ -17,7 +17,7 @@ On the web I work with TypeScript, React and Next.js, with Go and Node.js behind
 
 <em>Currently working on</em> [Hopper](https://hopperafrica.com) and [Ambient](https://ambientlab.live).
 
-<sub><em><b>Figure 1.</b> A communications satellite leaving the Space Shuttle, 1993.</em></sub>
+<sub><em><b>Figure 1.</b> A visitor made of stars.</em></sub>
 
 <br clear="both">
 
@@ -38,4 +38,4 @@ On the web I work with TypeScript, React and Next.js, with Go and Node.js behind
 
 <p align="center"><sub><em><b>Figure 2.</b> Contributions and streaks on GitHub.</em></sub></p>
 
-<p align="center"><sub><em><b>Acknowledgements.</b></em> Banner artwork signed ellart. Figure 1, cropped and shown in black and white: <a href="https://images.nasa.gov/details/sts051-71-054">ACTS satellite</a>, NASA.</sub></p>
+<p align="center"><sub><em><b>Acknowledgements.</b></em> Banner artwork signed ellart.</sub></p>
