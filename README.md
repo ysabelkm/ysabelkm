@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="design/banner-phone.webp"><img src="design/banner.webp" width="100%" alt="Ysabel (Kamsiyochukwu) Ezeani. Software Engineer, Communication Systems. Lagos, Nigeria. Set over white cartoon aliens on a black background."></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="design/header-phone.webp"><img src="design/header.webp" width="100%" alt="Ysabel (Kamsiyochukwu) Ezeani. Software Engineer, Communication Systems. Lagos, Nigeria. Set over white cartoon aliens on a black background."></picture></p>
 
 <p align="center">
   <a href="https://ye-portfolio-ten.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/website-dark.svg"><img src="design/buttons/website-light.svg" height="36" alt="Website"></picture></a>
