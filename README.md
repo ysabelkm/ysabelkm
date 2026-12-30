@@ -15,6 +15,8 @@ I build web and mobile software, from simple client-side communication apps to f
 
 On the web I work with TypeScript, React and Next.js, with Go and Node.js behind them. On mobile I use Flutter, React Native, Swift and Kotlin.
 
+<em>Currently working on</em> [Hopper](https://hopperafrica.com) and [Ambient](https://ambientlab.live).
+
 <sub><em><b>Figure 1.</b> A communications satellite leaving the Space Shuttle, 1993.</em></sub>
 
 <br clear="both">
