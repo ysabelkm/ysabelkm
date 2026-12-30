@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="design/banner-phone.jpg"><img src="design/banner.jpg" width="100%" alt="Ysabel (Kamsiyochukwu) Ezeani. Software Engineer, Communication Systems. Lagos, Nigeria. Set over white cartoon aliens on a black background."></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="design/banner-phone.webp"><img src="design/banner.webp" width="100%" alt="Ysabel (Kamsiyochukwu) Ezeani. Software Engineer, Communication Systems. Lagos, Nigeria. Set over white cartoon aliens on a black background."></picture></p>
 
 <p align="center">
   <a href="https://ye-portfolio-ten.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/website-dark.svg"><img src="design/buttons/website-light.svg" height="36" alt="Website"></picture></a>
@@ -9,7 +9,7 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/headings/abstract-dark.svg"><img src="design/headings/abstract-light.svg" height="38" alt="Abstract"></picture></h2>
 
-<img src="design/alien.jpg" align="right" width="28%" alt="Silhouette of an alien filled with stars, pointing to the left.">
+<picture><source media="(max-width: 600px)" srcset="design/alien-phone.webp"><img src="design/alien.webp" align="right" width="28%" alt="Silhouette of an alien filled with stars, pointing to the left."></picture>
 
 I build web and mobile software, from simple client-side communication apps to fintech platforms.
 
