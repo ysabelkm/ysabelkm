@@ -25,7 +25,7 @@ I've also had experience building really cool apps in Flutter and React Native, 
 
 <p align="center"><sub><em><b>Table 1.</b> The languages, frameworks and platforms I work with.</em></sub></p>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="design/apparatus-phone-dark.svg"><source media="(max-width: 600px)" srcset="design/apparatus-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="design/apparatus-dark.svg"><img src="design/apparatus-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Go, Swift, Kotlin. Frontend: React, Next.js, Tailwind CSS, Framer Motion. Backend: Node.js, MySQL, GraphQL, REST APIs, WebSockets. Mobile: Flutter, React Native. Cloud: Google Cloud, AWS, Hetzner, Microsoft Azure."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="design/skills-phone-dark.svg"><source media="(max-width: 600px)" srcset="design/skills-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="design/skills-dark.svg"><img src="design/skills-light.svg" width="100%" alt="Languages: TypeScript, JavaScript, Go, Swift, Kotlin. Frontend: React, Next.js, Tailwind CSS, Framer Motion. Backend: Node.js, MySQL, GraphQL, REST APIs, WebSockets. Mobile: Flutter, React Native. Cloud: Google Cloud, AWS, Hetzner, Microsoft Azure."></picture>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="design/headings/activity-dark.svg"><img src="design/headings/activity-light.svg" height="38" alt="Activity"></picture></h2>
 
