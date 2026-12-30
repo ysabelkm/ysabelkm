@@ -4,6 +4,7 @@
   <a href="https://ye-portfolio-ten.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/website-dark.svg"><img src="design/buttons/website-light.svg" height="36" alt="Website"></picture></a>
   <a href="https://www.linkedin.com/in/ysabel-ezeani"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/linkedin-dark.svg"><img src="design/buttons/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
   <a href="https://x.com/ysabelezeani"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/x-dark.svg"><img src="design/buttons/x-light.svg" height="36" alt="X"></picture></a>
+  <a href="https://dev.to/ysabelkm"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/dev-dark.svg"><img src="design/buttons/dev-light.svg" height="36" alt="DEV"></picture></a>
   <a href="mailto:ysabelezeani8@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/email-dark.svg"><img src="design/buttons/email-light.svg" height="36" alt="Email"></picture></a>
 </p>
 
