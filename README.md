@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="design/banner-phone.jpg"><img src="design/banner.jpg" width="100%" alt="Ysabel (Kamsiyochukwu) Ezeani. Software Engineer, Communication Systems. Lagos, Nigeria. Set over an illustration of an alien waving from a pink vintage car under an orange sky."></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="design/banner-phone.jpg"><img src="design/banner.jpg" width="100%" alt="Ysabel (Kamsiyochukwu) Ezeani. Software Engineer, Communication Systems. Lagos, Nigeria. Set over white cartoon aliens on a black background."></picture></p>
 
 <p align="center">
   <a href="https://ye-portfolio-ten.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/website-dark.svg"><img src="design/buttons/website-light.svg" height="36" alt="Website"></picture></a>
@@ -38,4 +38,4 @@ On the web I work with TypeScript, React and Next.js, with Go and Node.js behind
 
 <p align="center"><sub><em><b>Figure 2.</b> Contributions and streaks on GitHub.</em></sub></p>
 
-<p align="center"><sub><em><b>Acknowledgements.</b></em> Figure 1, cropped and shown in black and white: <a href="https://images.nasa.gov/details/sts051-71-054">ACTS satellite</a>, NASA.</sub></p>
+<p align="center"><sub><em><b>Acknowledgements.</b></em> Banner artwork signed ellart. Figure 1, cropped and shown in black and white: <a href="https://images.nasa.gov/details/sts051-71-054">ACTS satellite</a>, NASA.</sub></p>
