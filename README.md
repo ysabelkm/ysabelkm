@@ -1,7 +1,7 @@
 <p align="center"><picture><source media="(max-width: 600px)" srcset="design/header-phone.webp"><img src="design/header.webp" width="100%" alt="Ysabel (Kamsiyochukwu) Ezeani. Software Engineer, Communication Systems. Lagos, Nigeria. Set over white cartoon aliens on a black background."></picture></p>
 
 <p align="center">
-  <a href="https://ye-portfolio-ten.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/website-dark.svg"><img src="design/buttons/website-light.svg" height="36" alt="Website"></picture></a>
+  <a href="https://ye-portfolio-theta.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/website-dark.svg"><img src="design/buttons/website-light.svg" height="36" alt="Website"></picture></a>
   <a href="https://www.linkedin.com/in/ysabel-ezeani"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/linkedin-dark.svg"><img src="design/buttons/linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
   <a href="https://x.com/ysabelezeani"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/x-dark.svg"><img src="design/buttons/x-light.svg" height="36" alt="X"></picture></a>
   <a href="https://dev.to/ysabelkm"><picture><source media="(prefers-color-scheme: dark)" srcset="design/buttons/dev-dark.svg"><img src="design/buttons/dev-light.svg" height="36" alt="DEV"></picture></a>
@@ -14,7 +14,7 @@
 
 I build scalable, enterprise systems, primarily in TypeScript and Node.js, from simple client-side communication apps to fintech platforms.
 
-I've also had experience building really cool apps in Flutter and React Native, and you can check them out on [my website](https://ye-portfolio-ten.vercel.app). Kotlin has challenged me the most 💀 but it's all love, I've done great stuff in Kotlin and Swift.
+I've also had experience building really cool apps in Flutter and React Native, and you can check them out on [my website](https://ye-portfolio-theta.vercel.app). Kotlin has challenged me the most 💀 but it's all love, I've done great stuff in Kotlin and Swift.
 
 <em>Currently working on</em> [Hopper](https://hopperafrica.com) and [Ambient](https://ambientlab.live).
 
